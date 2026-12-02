@@ -25,7 +25,8 @@ Sou bacharel em Física pela UNIFEI e estou fazendo a transição para Ciência 
 | # | Curso | O que pratiquei | Pasta |
 |---|-------|-----------------|-------|
 | 07 | Pandas: conhecendo a biblioteca | Leitura de CSV, análise exploratória, `groupby`, `query`, dados nulos, filtros, novas colunas e gráficos | [ver](1-nivel-1/07-pandas-conhecendo-a-biblioteca) |
+| 08 | Pandas IO: trabalhando com diferentes formatos de arquivos | Leitura e escrita de CSV, Excel, Google Sheets, JSON (incluindo API) e bancos SQL com SQLAlchemy | [ver](1-nivel-1/08-pandas-io-formatos-de-arquivos) |
 
 ## Ferramentas
 
-Python · Pandas · NumPy · Matplotlib · SQL (SQLite) · Google Colab
+Python · Pandas · NumPy · Matplotlib · SQL (SQLite) · SQLAlchemy · Google Colab
